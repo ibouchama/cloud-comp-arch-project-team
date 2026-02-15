@@ -13,40 +13,40 @@ spec:
   cloudConfig:
     gceServiceAccount: default
   cloudProvider: gce
-  configBase: gs://<your-gs-bucket>/part3.k8s.local
+  configBase: gs://cca-eth-2025-group-94-ibouchama/part3.k8s.local
   containerRuntime: containerd
   etcdClusters:
-  - cpuRequest: 200m
-    etcdMembers:
-    - instanceGroup: master-europe-west1-b
-      name: a
-    memoryRequest: 100Mi
-    name: main
-  - cpuRequest: 100m
-    etcdMembers:
-    - instanceGroup: master-europe-west1-b
-      name: a
-    memoryRequest: 100Mi
-    name: events
+    - cpuRequest: 200m
+      etcdMembers:
+        - instanceGroup: master-europe-west1-b
+          name: a
+      memoryRequest: 100Mi
+      name: main
+    - cpuRequest: 100m
+      etcdMembers:
+        - instanceGroup: master-europe-west1-b
+          name: a
+      memoryRequest: 100Mi
+      name: events
   iam:
     allowContainerRegistry: true
     legacy: false
   kubelet:
     anonymousAuth: false
   kubernetesApiAccess:
-  - 0.0.0.0/0
+    - 0.0.0.0/0
   kubernetesVersion: 1.31.5
   masterPublicName: api.part3.k8s.local
   networking:
     kubenet: {}
   nonMasqueradeCIDR: 100.64.0.0/10
-  project: <your-cloud-computing-architecture-gcp-project>
+  project: cca-eth-2025-group-94
   sshAccess:
-  - 0.0.0.0/0
+    - 0.0.0.0/0
   subnets:
-  - name: europe-west1
-    region: europe-west1
-    type: Public
+    - name: europe-west1
+      region: europe-west1
+      type: Public
   topology:
     dns:
       type: None
@@ -56,7 +56,6 @@ spec:
     image: gcr.io/k8s-staging-cloud-provider-gcp/cloud-controller-manager:master@sha256:e125f4e6792978125546e64279a13de18fdf6b704edfec8400cac1254d3adf88
 
 ---
-
 apiVersion: kops.k8s.io/v1alpha2
 kind: InstanceGroup
 metadata:
@@ -74,12 +73,11 @@ spec:
     kops.k8s.io/instancegroup: master-europe-west1-b
   role: Master
   subnets:
-  - europe-west1
+    - europe-west1
   zones:
-  - europe-west1-b
+    - europe-west1-b
 
 ---
-
 apiVersion: kops.k8s.io/v1alpha2
 kind: InstanceGroup
 metadata:
@@ -98,11 +96,10 @@ spec:
     cca-project-nodetype: "client-measure"
   role: Node
   subnets:
-  - europe-west1
+    - europe-west1
   zones:
-  - europe-west1-b
+    - europe-west1-b
 ---
-
 apiVersion: kops.k8s.io/v1alpha2
 kind: InstanceGroup
 metadata:
@@ -121,12 +118,11 @@ spec:
     cca-project-nodetype: "client-agent-a"
   role: Node
   subnets:
-  - europe-west1
+    - europe-west1
   zones:
-  - europe-west1-b
+    - europe-west1-b
 
 ---
-
 apiVersion: kops.k8s.io/v1alpha2
 kind: InstanceGroup
 metadata:
@@ -145,9 +141,9 @@ spec:
     cca-project-nodetype: "client-agent-b"
   role: Node
   subnets:
-  - europe-west1
+    - europe-west1
   zones:
-  - europe-west1-b
+    - europe-west1-b
 
 ---
 apiVersion: kops.k8s.io/v1alpha2
@@ -168,9 +164,9 @@ spec:
     cca-project-nodetype: "node-a-2core"
   role: Node
   subnets:
-  - europe-west1
+    - europe-west1
   zones:
-  - europe-west1-b
+    - europe-west1-b
 
 ---
 apiVersion: kops.k8s.io/v1alpha2
@@ -191,9 +187,9 @@ spec:
     cca-project-nodetype: "node-b-2core"
   role: Node
   subnets:
-  - europe-west1
+    - europe-west1
   zones:
-  - europe-west1-b
+    - europe-west1-b
 
 ---
 apiVersion: kops.k8s.io/v1alpha2
@@ -215,9 +211,9 @@ spec:
   role: Node
   rootVolumeType: pd-ssd
   subnets:
-  - europe-west1
+    - europe-west1
   zones:
-  - europe-west1-b
+    - europe-west1-b
 
 ---
 apiVersion: kops.k8s.io/v1alpha2
@@ -238,6 +234,6 @@ spec:
     cca-project-nodetype: "node-d-4core"
   role: Node
   subnets:
-  - europe-west1
+    - europe-west1
   zones:
-  - europe-west1-b
+    - europe-west1-b

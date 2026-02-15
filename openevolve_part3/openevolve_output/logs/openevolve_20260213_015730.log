@@ -1,0 +1,39 @@
+2026-02-13 01:57:30,351 - openevolve.controller - INFO - Logging to openevolve_output/logs/openevolve_20260213_015730.log
+2026-02-13 01:57:30,370 - openevolve.controller - INFO - Set random seed to 42 for reproducibility
+2026-02-13 01:57:30,401 - openevolve.llm.openai - INFO - Initialized OpenAI LLM with model: swiss-ai/Apertus-70B-Instruct-2509
+2026-02-13 01:57:30,407 - openevolve.llm.openai - INFO - Initialized OpenAI LLM with model: swiss-ai/Apertus-8B-Instruct-2509
+2026-02-13 01:57:30,407 - openevolve.llm.ensemble - INFO - Initialized LLM ensemble with models: swiss-ai/Apertus-70B-Instruct-2509 (weight: 0.70), swiss-ai/Apertus-8B-Instruct-2509 (weight: 0.30)
+2026-02-13 01:57:30,419 - openevolve.llm.ensemble - INFO - Initialized LLM ensemble with models: swiss-ai/Apertus-70B-Instruct-2509 (weight: 0.70), swiss-ai/Apertus-8B-Instruct-2509 (weight: 0.30)
+2026-02-13 01:57:30,423 - openevolve.prompt.sampler - INFO - Initialized prompt sampler
+2026-02-13 01:57:30,423 - openevolve.prompt.sampler - INFO - Set custom templates: system=evaluator_system_message, user=None
+2026-02-13 01:57:30,423 - openevolve.database - INFO - Initialized program database with 0 programs
+2026-02-13 01:57:30,427 - openevolve.evaluator - INFO - Successfully loaded evaluation function from evaluator.py
+2026-02-13 01:57:30,428 - openevolve.evaluator - INFO - Initialized evaluator with evaluator.py
+2026-02-13 01:57:30,428 - openevolve.controller - INFO - Initialized OpenEvolve with initial_scheduler.py
+2026-02-13 01:57:30,428 - openevolve.controller - INFO - Adding initial program to database
+2026-02-13 02:12:14,186 - openevolve.evaluator - INFO - Evaluated program 6214506d-dae9-45bb-a28b-fce51378c584 in 883.76s: combined_score=-200.0000, makespan=726.1537, completed_jobs=6.0000, failed_jobs=1.0000, timed_out=0.0000
+2026-02-13 02:12:14,190 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 5, 'diversity': 0}
+2026-02-13 02:12:14,294 - openevolve.process_parallel - INFO - Initialized process parallel controller with 1 workers
+2026-02-13 02:12:14,296 - openevolve.process_parallel - INFO - Set max None tasks per child
+2026-02-13 02:12:14,297 - openevolve.process_parallel - INFO - Started process pool with 1 processes
+2026-02-13 02:12:14,297 - openevolve.controller - INFO - Using island-based evolution with 2 islands
+2026-02-13 02:12:14,297 - openevolve.database - INFO - Island Status:
+2026-02-13 02:12:14,297 - openevolve.database - INFO -  * Island 0: 1 programs, best=-200.0000, avg=-200.0000, diversity=0.00, gen=0 (best: 6214506d-dae9-45bb-a28b-fce51378c584)
+2026-02-13 02:12:14,297 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-02-13 02:12:14,298 - openevolve.process_parallel - INFO - Starting process-based evolution from iteration 1 for 10 iterations (total: 11)
+2026-02-13 02:12:14,304 - openevolve.process_parallel - INFO - Early stopping disabled
+2026-02-13 02:12:44,360 - openevolve.process_parallel - WARNING - Iteration 1 error: LLM generation failed: Internal Server Error
+2026-02-13 02:13:13,208 - openevolve.process_parallel - WARNING - Iteration 2 error: LLM generation failed: Internal Server Error
+2026-02-13 02:13:42,933 - openevolve.process_parallel - WARNING - Iteration 3 error: LLM generation failed: Internal Server Error
+2026-02-13 02:14:12,649 - openevolve.process_parallel - WARNING - Iteration 4 error: LLM generation failed: Internal Server Error
+2026-02-13 02:14:42,098 - openevolve.process_parallel - WARNING - Iteration 5 error: LLM generation failed: Internal Server Error
+2026-02-13 02:15:11,941 - openevolve.process_parallel - WARNING - Iteration 6 error: LLM generation failed: Internal Server Error
+2026-02-13 02:15:40,984 - openevolve.process_parallel - WARNING - Iteration 7 error: LLM generation failed: Internal Server Error
+2026-02-13 02:16:10,692 - openevolve.process_parallel - WARNING - Iteration 8 error: LLM generation failed: Internal Server Error
+2026-02-13 02:16:39,901 - openevolve.process_parallel - WARNING - Iteration 9 error: LLM generation failed: Internal Server Error
+2026-02-13 02:17:08,720 - openevolve.process_parallel - WARNING - Iteration 10 error: LLM generation failed: Internal Server Error
+2026-02-13 02:17:08,721 - openevolve.process_parallel - INFO - ✅ Evolution completed - Maximum iterations reached
+2026-02-13 02:17:08,849 - openevolve.process_parallel - INFO - Stopped process pool
+2026-02-13 02:17:08,849 - openevolve.controller - INFO - Using tracked best program: 6214506d-dae9-45bb-a28b-fce51378c584
+2026-02-13 02:17:08,849 - openevolve.controller - INFO - Evolution complete. Best program has metrics: combined_score=-200.0000, makespan=726.1537, completed_jobs=6.0000, failed_jobs=1.0000, timed_out=0.0000
+2026-02-13 02:17:08,851 - openevolve.controller - INFO - Saved best program to openevolve_output/best/best_program.py with program info to openevolve_output/best/best_program_info.json

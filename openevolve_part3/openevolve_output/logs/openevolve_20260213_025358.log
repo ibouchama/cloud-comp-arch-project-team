@@ -1,0 +1,31 @@
+2026-02-13 02:53:58,246 - openevolve.controller - INFO - Logging to openevolve_output/logs/openevolve_20260213_025358.log
+2026-02-13 02:53:58,267 - openevolve.controller - INFO - Set random seed to 42 for reproducibility
+2026-02-13 02:53:58,301 - openevolve.llm.openai - INFO - Initialized OpenAI LLM with model: gpt-4o-mini
+2026-02-13 02:53:58,302 - openevolve.llm.ensemble - INFO - Initialized LLM ensemble with models: gpt-4o-mini (weight: 1.00)
+2026-02-13 02:53:58,314 - openevolve.prompt.sampler - INFO - Initialized prompt sampler
+2026-02-13 02:53:58,314 - openevolve.prompt.sampler - INFO - Set custom templates: system=evaluator_system_message, user=None
+2026-02-13 02:53:58,314 - openevolve.database - INFO - Initialized program database with 0 programs
+2026-02-13 02:53:58,315 - openevolve.evaluator - INFO - Successfully loaded evaluation function from evaluator.py
+2026-02-13 02:53:58,315 - openevolve.evaluator - INFO - Initialized evaluator with evaluator.py
+2026-02-13 02:53:58,315 - openevolve.controller - INFO - Initialized OpenEvolve with initial_scheduler.py
+2026-02-13 02:53:58,315 - openevolve.controller - INFO - Adding initial program to database
+2026-02-13 03:08:41,208 - openevolve.evaluator - INFO - Evaluated program 5905899c-8e52-419f-800d-b1268eae4503 in 882.89s: combined_score=-200.0000, makespan=723.5613, completed_jobs=6.0000, failed_jobs=1.0000, timed_out=0.0000
+2026-02-13 03:08:41,213 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 5, 'diversity': 0}
+2026-02-13 03:08:41,238 - openevolve.process_parallel - INFO - Initialized process parallel controller with 1 workers
+2026-02-13 03:08:41,240 - openevolve.process_parallel - INFO - Set max None tasks per child
+2026-02-13 03:08:41,240 - openevolve.process_parallel - INFO - Started process pool with 1 processes
+2026-02-13 03:08:41,241 - openevolve.controller - INFO - Using island-based evolution with 2 islands
+2026-02-13 03:08:41,241 - openevolve.database - INFO - Island Status:
+2026-02-13 03:08:41,241 - openevolve.database - INFO -  * Island 0: 1 programs, best=-200.0000, avg=-200.0000, diversity=0.00, gen=0 (best: 5905899c-8e52-419f-800d-b1268eae4503)
+2026-02-13 03:08:41,241 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-02-13 03:08:41,241 - openevolve.process_parallel - INFO - Starting process-based evolution from iteration 1 for 10 iterations (total: 11)
+2026-02-13 03:08:41,246 - openevolve.process_parallel - INFO - Early stopping disabled
+2026-02-13 03:08:58,268 - openevolve.process_parallel - WARNING - Iteration 1 error: LLM generation failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-rc-5_****************vgnA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-02-13 03:09:14,428 - openevolve.process_parallel - WARNING - Iteration 2 error: LLM generation failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-rc-5_****************vgnA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-02-13 03:09:30,545 - openevolve.process_parallel - WARNING - Iteration 3 error: LLM generation failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-rc-5_****************vgnA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-02-13 03:09:37,762 - openevolve.controller - INFO - Received signal 2, initiating graceful shutdown...
+2026-02-13 03:09:37,763 - openevolve.process_parallel - INFO - Graceful shutdown requested...
+2026-02-13 03:09:37,769 - openevolve.process_parallel - INFO - Shutdown requested, canceling remaining evaluations...
+2026-02-13 03:09:37,769 - openevolve.process_parallel - INFO - ✅ Evolution completed - Shutdown requested
+2026-02-13 03:09:37,769 - openevolve.controller - INFO - Evolution stopped due to shutdown request
+2026-02-13 03:09:43,157 - openevolve.controller - INFO - Force exit requested - terminating immediately

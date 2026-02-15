@@ -1,0 +1,28 @@
+# OpenEvolve configuration for Part 3 scheduling policy evolution
+
+max_iterations: 10
+random_seed: 42
+
+# LLM Configuration
+llm:
+  api_base: "https://api.openai.com/v1"
+  api_key: "${OPENAI_API_KEY}"
+  temperature: 0.8
+  max_tokens: 4096
+  models:
+    - name: "gpt-4o-mini"
+      weight: 1.0
+
+# Prompt configuration
+prompt:
+  template_dir: "prompts"
+
+# Database / Population
+database:
+  population_size: 8
+  num_islands: 2
+
+# Evaluator
+evaluator:
+  cascade_evaluation: false
+  timeout: 2700

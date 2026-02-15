@@ -1,0 +1,11 @@
+2026-02-13 12:37:59,552 - openevolve.controller - INFO - Logging to openevolve_output/logs/openevolve_20260213_123759.log
+2026-02-13 12:37:59,574 - openevolve.controller - INFO - Set random seed to 42 for reproducibility
+2026-02-13 12:37:59,607 - openevolve.llm.openai - INFO - Initialized OpenAI LLM with model: gpt-4o-mini
+2026-02-13 12:37:59,607 - openevolve.llm.ensemble - INFO - Initialized LLM ensemble with models: gpt-4o-mini (weight: 1.00)
+2026-02-13 12:37:59,616 - openevolve.prompt.sampler - INFO - Initialized prompt sampler
+2026-02-13 12:37:59,617 - openevolve.prompt.sampler - INFO - Set custom templates: system=evaluator_system_message, user=None
+2026-02-13 12:37:59,617 - openevolve.database - INFO - Initialized program database with 0 programs
+2026-02-13 12:37:59,622 - openevolve.evaluator - INFO - Successfully loaded evaluation function from evaluator.py
+2026-02-13 12:37:59,622 - openevolve.evaluator - INFO - Initialized evaluator with evaluator.py
+2026-02-13 12:37:59,622 - openevolve.controller - INFO - Initialized OpenEvolve with initial_scheduler.py
+2026-02-13 12:37:59,622 - openevolve.controller - INFO - Adding initial program to database

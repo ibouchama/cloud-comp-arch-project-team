@@ -1,0 +1,21 @@
+{
+  "id": "e809ef6a-c8b0-4b23-a463-268686c70f3a",
+  "generation": 1,
+  "iteration": 1,
+  "timestamp": 1770993452.098696,
+  "parent_id": "b58f65be-f9da-411e-8f6d-cf4c4e37e264",
+  "metrics": {
+    "combined_score": 91.16666666666667,
+    "makespan": 339.0,
+    "makespan_score": 81.16666666666667,
+    "slo_penalty": 10.0,
+    "completed_jobs": 7.0,
+    "failed_jobs": 0.0,
+    "max_p95_us": 0.0,
+    "avg_p95_us": 0.0,
+    "slo_violations": 0.0,
+    "total_measurements": 0.0
+  },
+  "language": "python",
+  "saved_at": 1770994019.3932102
+}

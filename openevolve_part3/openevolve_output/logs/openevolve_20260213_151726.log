@@ -1,0 +1,43 @@
+2026-02-13 15:17:26,361 - openevolve.controller - INFO - Logging to openevolve_output/logs/openevolve_20260213_151726.log
+2026-02-13 15:17:26,379 - openevolve.controller - INFO - Set random seed to 42 for reproducibility
+2026-02-13 15:17:26,408 - openevolve.llm.openai - INFO - Initialized OpenAI LLM with model: gpt-4o-mini
+2026-02-13 15:17:26,409 - openevolve.llm.ensemble - INFO - Initialized LLM ensemble with models: gpt-4o-mini (weight: 1.00)
+2026-02-13 15:17:26,418 - openevolve.prompt.sampler - INFO - Initialized prompt sampler
+2026-02-13 15:17:26,418 - openevolve.prompt.sampler - INFO - Set custom templates: system=evaluator_system_message, user=None
+2026-02-13 15:17:26,418 - openevolve.database - INFO - Initialized program database with 0 programs
+2026-02-13 15:17:26,424 - openevolve.evaluator - INFO - Successfully loaded evaluation function from evaluator.py
+2026-02-13 15:17:26,424 - openevolve.evaluator - INFO - Initialized evaluator with evaluator.py
+2026-02-13 15:17:26,424 - openevolve.controller - INFO - Initialized OpenEvolve with initial_scheduler.py
+2026-02-13 15:17:26,424 - openevolve.controller - INFO - Adding initial program to database
+2026-02-13 15:26:17,136 - openevolve.evaluator - INFO - Evaluated program b58f65be-f9da-411e-8f6d-cf4c4e37e264 in 530.71s: combined_score=47.1203, makespan=337.0000, makespan_score=81.2778, slo_penalty=-34.1575, completed_jobs=7.0000, failed_jobs=0.0000, max_p95_us=2947.0000, avg_p95_us=522.7313, slo_violations=3.0000, total_measurements=32.0000
+2026-02-13 15:26:17,140 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 5, 'diversity': 0}
+2026-02-13 15:26:17,156 - openevolve.process_parallel - INFO - Initialized process parallel controller with 1 workers
+2026-02-13 15:26:17,157 - openevolve.process_parallel - INFO - Set max None tasks per child
+2026-02-13 15:26:17,158 - openevolve.process_parallel - INFO - Started process pool with 1 processes
+2026-02-13 15:26:17,158 - openevolve.controller - INFO - Using island-based evolution with 2 islands
+2026-02-13 15:26:17,159 - openevolve.database - INFO - Island Status:
+2026-02-13 15:26:17,159 - openevolve.database - INFO -  * Island 0: 1 programs, best=47.1203, avg=47.1203, diversity=0.00, gen=0 (best: b58f65be-f9da-411e-8f6d-cf4c4e37e264)
+2026-02-13 15:26:17,159 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-02-13 15:26:17,159 - openevolve.process_parallel - INFO - Starting process-based evolution from iteration 1 for 10 iterations (total: 11)
+2026-02-13 15:26:17,165 - openevolve.process_parallel - INFO - Early stopping disabled
+2026-02-13 15:37:32,109 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 9, 'diversity': 5}
+2026-02-13 15:37:32,111 - openevolve.database - INFO - New best program e809ef6a-c8b0-4b23-a463-268686c70f3a replaces b58f65be-f9da-411e-8f6d-cf4c4e37e264 (combined_score: 47.1203 → 91.1667, +44.0464)
+2026-02-13 15:37:32,111 - openevolve.process_parallel - INFO - Iteration 1: Program e809ef6a-c8b0-4b23-a463-268686c70f3a (parent: b58f65be-f9da-411e-8f6d-cf4c4e37e264) completed in 674.32s
+2026-02-13 15:37:32,112 - openevolve.process_parallel - INFO - Metrics: combined_score=91.1667, makespan=339.0000, makespan_score=81.1667, slo_penalty=10.0000, completed_jobs=7.0000, failed_jobs=0.0000, max_p95_us=0.0000, avg_p95_us=0.0000, slo_violations=0.0000, total_measurements=0.0000
+2026-02-13 15:37:32,112 - openevolve.process_parallel - INFO - 🌟 New best solution found at iteration 1: e809ef6a-c8b0-4b23-a463-268686c70f3a
+2026-02-13 15:43:19,891 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 0}
+2026-02-13 15:43:19,892 - openevolve.process_parallel - INFO - Iteration 2: Program 3aa2aa51-0f31-4bc5-9882-45b1bf261941 (parent: b58f65be-f9da-411e-8f6d-cf4c4e37e264) completed in 347.78s
+2026-02-13 15:43:19,892 - openevolve.process_parallel - INFO - Metrics: combined_score=-10000.0000
+2026-02-13 15:43:47,466 - openevolve.process_parallel - WARNING - Iteration 3 error: LLM generation failed: Connection error.
+2026-02-13 15:44:14,858 - openevolve.process_parallel - WARNING - Iteration 4 error: LLM generation failed: Connection error.
+2026-02-13 15:44:42,045 - openevolve.process_parallel - WARNING - Iteration 5 error: LLM generation failed: Connection error.
+2026-02-13 15:45:08,994 - openevolve.process_parallel - WARNING - Iteration 6 error: LLM generation failed: Connection error.
+2026-02-13 15:45:36,807 - openevolve.process_parallel - WARNING - Iteration 7 error: LLM generation failed: Connection error.
+2026-02-13 15:46:03,995 - openevolve.process_parallel - WARNING - Iteration 8 error: LLM generation failed: Connection error.
+2026-02-13 15:46:31,705 - openevolve.process_parallel - WARNING - Iteration 9 error: LLM generation failed: Connection error.
+2026-02-13 15:46:59,157 - openevolve.process_parallel - WARNING - Iteration 10 error: LLM generation failed: Connection error.
+2026-02-13 15:46:59,159 - openevolve.process_parallel - INFO - ✅ Evolution completed - Maximum iterations reached
+2026-02-13 15:46:59,391 - openevolve.process_parallel - INFO - Stopped process pool
+2026-02-13 15:46:59,392 - openevolve.controller - INFO - Using tracked best program: e809ef6a-c8b0-4b23-a463-268686c70f3a
+2026-02-13 15:46:59,392 - openevolve.controller - INFO - Evolution complete. Best program has metrics: combined_score=91.1667, makespan=339.0000, makespan_score=81.1667, slo_penalty=10.0000, completed_jobs=7.0000, failed_jobs=0.0000, max_p95_us=0.0000, avg_p95_us=0.0000, slo_violations=0.0000, total_measurements=0.0000
+2026-02-13 15:46:59,393 - openevolve.controller - INFO - Saved best program to openevolve_output/best/best_program.py with program info to openevolve_output/best/best_program_info.json

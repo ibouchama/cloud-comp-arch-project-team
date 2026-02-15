@@ -1,0 +1,37 @@
+2026-02-13 02:30:20,856 - openevolve.controller - INFO - Logging to openevolve_output/logs/openevolve_20260213_023020.log
+2026-02-13 02:30:20,877 - openevolve.controller - INFO - Set random seed to 42 for reproducibility
+2026-02-13 02:30:20,912 - openevolve.llm.openai - INFO - Initialized OpenAI LLM with model: zai-org/GLM-4.7-Flash
+2026-02-13 02:30:20,912 - openevolve.llm.ensemble - INFO - Initialized LLM ensemble with models: zai-org/GLM-4.7-Flash (weight: 1.00)
+2026-02-13 02:30:20,921 - openevolve.prompt.sampler - INFO - Initialized prompt sampler
+2026-02-13 02:30:20,922 - openevolve.prompt.sampler - INFO - Set custom templates: system=evaluator_system_message, user=None
+2026-02-13 02:30:20,922 - openevolve.database - INFO - Initialized program database with 0 programs
+2026-02-13 02:30:20,923 - openevolve.evaluator - INFO - Successfully loaded evaluation function from evaluator.py
+2026-02-13 02:30:20,923 - openevolve.evaluator - INFO - Initialized evaluator with evaluator.py
+2026-02-13 02:30:20,923 - openevolve.controller - INFO - Initialized OpenEvolve with initial_scheduler.py
+2026-02-13 02:30:20,923 - openevolve.controller - INFO - Adding initial program to database
+2026-02-13 02:45:03,564 - openevolve.evaluator - INFO - Evaluated program bf5bebc9-6b5a-4766-86bf-ed6a3df5cdc8 in 882.64s: combined_score=-200.0000, makespan=723.2883, completed_jobs=6.0000, failed_jobs=1.0000, timed_out=0.0000
+2026-02-13 02:45:03,567 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 5, 'diversity': 0}
+2026-02-13 02:45:03,590 - openevolve.process_parallel - INFO - Initialized process parallel controller with 1 workers
+2026-02-13 02:45:03,592 - openevolve.process_parallel - INFO - Set max None tasks per child
+2026-02-13 02:45:03,593 - openevolve.process_parallel - INFO - Started process pool with 1 processes
+2026-02-13 02:45:03,593 - openevolve.controller - INFO - Using island-based evolution with 2 islands
+2026-02-13 02:45:03,593 - openevolve.database - INFO - Island Status:
+2026-02-13 02:45:03,593 - openevolve.database - INFO -  * Island 0: 1 programs, best=-200.0000, avg=-200.0000, diversity=0.00, gen=0 (best: bf5bebc9-6b5a-4766-86bf-ed6a3df5cdc8)
+2026-02-13 02:45:03,593 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-02-13 02:45:03,593 - openevolve.process_parallel - INFO - Starting process-based evolution from iteration 1 for 10 iterations (total: 11)
+2026-02-13 02:45:03,599 - openevolve.process_parallel - INFO - Early stopping disabled
+2026-02-13 02:45:34,115 - openevolve.process_parallel - WARNING - Iteration 1 error: LLM generation failed: Internal Server Error
+2026-02-13 02:46:03,580 - openevolve.process_parallel - WARNING - Iteration 2 error: LLM generation failed: Internal Server Error
+2026-02-13 02:46:32,255 - openevolve.process_parallel - WARNING - Iteration 3 error: LLM generation failed: Internal Server Error
+2026-02-13 02:47:01,789 - openevolve.process_parallel - WARNING - Iteration 4 error: LLM generation failed: Internal Server Error
+2026-02-13 02:47:30,552 - openevolve.process_parallel - WARNING - Iteration 5 error: LLM generation failed: Internal Server Error
+2026-02-13 02:47:59,567 - openevolve.process_parallel - WARNING - Iteration 6 error: LLM generation failed: Internal Server Error
+2026-02-13 02:48:28,816 - openevolve.process_parallel - WARNING - Iteration 7 error: LLM generation failed: Internal Server Error
+2026-02-13 02:48:57,993 - openevolve.process_parallel - WARNING - Iteration 8 error: LLM generation failed: Internal Server Error
+2026-02-13 02:49:27,262 - openevolve.process_parallel - WARNING - Iteration 9 error: LLM generation failed: Internal Server Error
+2026-02-13 02:49:56,412 - openevolve.process_parallel - WARNING - Iteration 10 error: LLM generation failed: Internal Server Error
+2026-02-13 02:49:56,414 - openevolve.process_parallel - INFO - ✅ Evolution completed - Maximum iterations reached
+2026-02-13 02:49:56,535 - openevolve.process_parallel - INFO - Stopped process pool
+2026-02-13 02:49:56,535 - openevolve.controller - INFO - Using tracked best program: bf5bebc9-6b5a-4766-86bf-ed6a3df5cdc8
+2026-02-13 02:49:56,535 - openevolve.controller - INFO - Evolution complete. Best program has metrics: combined_score=-200.0000, makespan=723.2883, completed_jobs=6.0000, failed_jobs=1.0000, timed_out=0.0000
+2026-02-13 02:49:56,537 - openevolve.controller - INFO - Saved best program to openevolve_output/best/best_program.py with program info to openevolve_output/best/best_program_info.json

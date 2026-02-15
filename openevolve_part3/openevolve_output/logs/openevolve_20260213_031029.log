@@ -1,0 +1,36 @@
+2026-02-13 03:10:29,041 - openevolve.controller - INFO - Logging to openevolve_output/logs/openevolve_20260213_031029.log
+2026-02-13 03:10:29,062 - openevolve.controller - INFO - Set random seed to 42 for reproducibility
+2026-02-13 03:10:29,091 - openevolve.llm.openai - INFO - Initialized OpenAI LLM with model: gpt-4o-mini
+2026-02-13 03:10:29,091 - openevolve.llm.ensemble - INFO - Initialized LLM ensemble with models: gpt-4o-mini (weight: 1.00)
+2026-02-13 03:10:29,100 - openevolve.prompt.sampler - INFO - Initialized prompt sampler
+2026-02-13 03:10:29,101 - openevolve.prompt.sampler - INFO - Set custom templates: system=evaluator_system_message, user=None
+2026-02-13 03:10:29,101 - openevolve.database - INFO - Initialized program database with 0 programs
+2026-02-13 03:10:29,102 - openevolve.evaluator - INFO - Successfully loaded evaluation function from evaluator.py
+2026-02-13 03:10:29,102 - openevolve.evaluator - INFO - Initialized evaluator with evaluator.py
+2026-02-13 03:10:29,102 - openevolve.controller - INFO - Initialized OpenEvolve with initial_scheduler.py
+2026-02-13 03:10:29,102 - openevolve.controller - INFO - Adding initial program to database
+2026-02-13 03:25:11,780 - openevolve.evaluator - INFO - Evaluated program e178575f-6c88-4817-bc00-713f673d2f94 in 882.68s: combined_score=-200.0000, makespan=724.1240, completed_jobs=6.0000, failed_jobs=1.0000, timed_out=0.0000
+2026-02-13 03:25:11,784 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 5, 'diversity': 0}
+2026-02-13 03:25:11,808 - openevolve.process_parallel - INFO - Initialized process parallel controller with 1 workers
+2026-02-13 03:25:11,811 - openevolve.process_parallel - INFO - Set max None tasks per child
+2026-02-13 03:25:11,811 - openevolve.process_parallel - INFO - Started process pool with 1 processes
+2026-02-13 03:25:11,811 - openevolve.controller - INFO - Using island-based evolution with 2 islands
+2026-02-13 03:25:11,812 - openevolve.database - INFO - Island Status:
+2026-02-13 03:25:11,812 - openevolve.database - INFO -  * Island 0: 1 programs, best=-200.0000, avg=-200.0000, diversity=0.00, gen=0 (best: e178575f-6c88-4817-bc00-713f673d2f94)
+2026-02-13 03:25:11,812 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-02-13 03:25:11,812 - openevolve.process_parallel - INFO - Starting process-based evolution from iteration 1 for 10 iterations (total: 11)
+2026-02-13 03:25:11,817 - openevolve.process_parallel - INFO - Early stopping disabled
+2026-02-13 03:40:27,683 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 5}
+2026-02-13 03:40:27,685 - openevolve.process_parallel - INFO - Iteration 1: Program 687635c7-b1cf-46fb-b980-486c37024463 (parent: e178575f-6c88-4817-bc00-713f673d2f94) completed in 915.28s
+2026-02-13 03:40:27,685 - openevolve.process_parallel - INFO - Metrics: combined_score=-200.0000, makespan=723.4815, completed_jobs=6.0000, failed_jobs=1.0000, timed_out=0.0000
+2026-02-13 03:40:48,657 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 9}
+2026-02-13 03:40:48,657 - openevolve.process_parallel - INFO - Iteration 2: Program a07aad21-cf62-4845-8876-3311e12ddab5 (parent: e178575f-6c88-4817-bc00-713f673d2f94) completed in 20.98s
+2026-02-13 03:40:48,657 - openevolve.process_parallel - INFO - Metrics: combined_score=-10000.0000
+2026-02-13 03:41:55,534 - openevolve.controller - INFO - Received signal 2, initiating graceful shutdown...
+2026-02-13 03:41:55,537 - openevolve.process_parallel - INFO - Graceful shutdown requested...
+2026-02-13 03:41:55,538 - openevolve.process_parallel - INFO - Shutdown requested, canceling remaining evaluations...
+2026-02-13 03:41:55,538 - openevolve.process_parallel - INFO - ✅ Evolution completed - Shutdown requested
+2026-02-13 03:41:55,538 - openevolve.controller - INFO - Evolution stopped due to shutdown request
+2026-02-13 03:41:57,953 - openevolve.controller - INFO - Force exit requested - terminating immediately
+2026-02-13 03:42:02,974 - openevolve.controller - INFO - Force exit requested - terminating immediately
+2026-02-13 03:42:04,436 - openevolve.controller - INFO - Force exit requested - terminating immediately

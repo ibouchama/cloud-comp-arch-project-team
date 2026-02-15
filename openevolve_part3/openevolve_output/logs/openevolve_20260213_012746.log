@@ -1,0 +1,11 @@
+2026-02-13 01:27:46,384 - openevolve.controller - INFO - Logging to openevolve_output/logs/openevolve_20260213_012746.log
+2026-02-13 01:27:46,445 - openevolve.controller - INFO - Set random seed to 42 for reproducibility
+2026-02-13 01:27:46,478 - openevolve.llm.openai - INFO - Initialized OpenAI LLM with model: swiss-ai/Apertus-8B-Instruct-2509
+2026-02-13 01:27:46,478 - openevolve.llm.ensemble - INFO - Initialized LLM ensemble with models: swiss-ai/Apertus-8B-Instruct-2509 (weight: 1.00)
+2026-02-13 01:27:46,487 - openevolve.prompt.sampler - INFO - Initialized prompt sampler
+2026-02-13 01:27:46,488 - openevolve.prompt.sampler - INFO - Set custom templates: system=evaluator_system_message, user=None
+2026-02-13 01:27:46,488 - openevolve.database - INFO - Initialized program database with 0 programs
+2026-02-13 01:27:46,492 - openevolve.evaluator - INFO - Successfully loaded evaluation function from evaluator.py
+2026-02-13 01:27:46,492 - openevolve.evaluator - INFO - Initialized evaluator with evaluator.py
+2026-02-13 01:27:46,492 - openevolve.controller - INFO - Initialized OpenEvolve with initial_scheduler.py
+2026-02-13 01:27:46,492 - openevolve.controller - INFO - Adding initial program to database

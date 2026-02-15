@@ -1,0 +1,63 @@
+2026-02-13 13:24:11,916 - openevolve.controller - INFO - Logging to openevolve_output/logs/openevolve_20260213_132411.log
+2026-02-13 13:24:11,935 - openevolve.controller - INFO - Set random seed to 42 for reproducibility
+2026-02-13 13:24:11,970 - openevolve.llm.openai - INFO - Initialized OpenAI LLM with model: gpt-4o-mini
+2026-02-13 13:24:11,970 - openevolve.llm.ensemble - INFO - Initialized LLM ensemble with models: gpt-4o-mini (weight: 1.00)
+2026-02-13 13:24:11,979 - openevolve.prompt.sampler - INFO - Initialized prompt sampler
+2026-02-13 13:24:11,980 - openevolve.prompt.sampler - INFO - Set custom templates: system=evaluator_system_message, user=None
+2026-02-13 13:24:11,980 - openevolve.database - INFO - Initialized program database with 0 programs
+2026-02-13 13:24:11,985 - openevolve.evaluator - INFO - Successfully loaded evaluation function from evaluator.py
+2026-02-13 13:24:11,985 - openevolve.evaluator - INFO - Initialized evaluator with evaluator.py
+2026-02-13 13:24:11,985 - openevolve.controller - INFO - Initialized OpenEvolve with initial_scheduler.py
+2026-02-13 13:24:11,985 - openevolve.controller - INFO - Adding initial program to database
+2026-02-13 13:43:30,588 - openevolve.evaluator - INFO - Evaluated program 8566580c-311a-4aab-b109-7a21ee9d0039 in 1158.60s: combined_score=-400.0000, makespan=970.0000, completed_jobs=5.0000, failed_jobs=2.0000, timed_out=0.0000
+2026-02-13 13:43:30,590 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 5, 'diversity': 0}
+2026-02-13 13:43:30,644 - openevolve.process_parallel - INFO - Initialized process parallel controller with 1 workers
+2026-02-13 13:43:30,646 - openevolve.process_parallel - INFO - Set max None tasks per child
+2026-02-13 13:43:30,646 - openevolve.process_parallel - INFO - Started process pool with 1 processes
+2026-02-13 13:43:30,646 - openevolve.controller - INFO - Using island-based evolution with 2 islands
+2026-02-13 13:43:30,646 - openevolve.database - INFO - Island Status:
+2026-02-13 13:43:30,646 - openevolve.database - INFO -  * Island 0: 1 programs, best=-400.0000, avg=-400.0000, diversity=0.00, gen=0 (best: 8566580c-311a-4aab-b109-7a21ee9d0039)
+2026-02-13 13:43:30,646 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-02-13 13:43:30,647 - openevolve.process_parallel - INFO - Starting process-based evolution from iteration 1 for 10 iterations (total: 11)
+2026-02-13 13:43:30,652 - openevolve.process_parallel - INFO - Early stopping disabled
+2026-02-13 13:43:57,850 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 9, 'diversity': 5}
+2026-02-13 13:43:57,851 - openevolve.process_parallel - INFO - Iteration 1: Program 4c3b6e9b-c295-4b16-9322-5cf08a68dc81 (parent: 8566580c-311a-4aab-b109-7a21ee9d0039) completed in 26.60s
+2026-02-13 13:43:57,851 - openevolve.process_parallel - INFO - Metrics: combined_score=-5000.0000
+2026-02-13 14:22:37,559 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 4, 'diversity': 0}
+2026-02-13 14:22:37,561 - openevolve.process_parallel - INFO - Iteration 2: Program 4f6ee0f4-0b8c-4d93-a7a4-bda7c98a0492 (parent: 8566580c-311a-4aab-b109-7a21ee9d0039) completed in 2319.70s
+2026-02-13 14:22:37,561 - openevolve.process_parallel - INFO - Metrics: combined_score=-400.0000, makespan=1024.0000, completed_jobs=5.0000, failed_jobs=2.0000, timed_out=0.0000
+2026-02-13 14:22:57,337 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 9, 'diversity': 9}
+2026-02-13 14:22:57,338 - openevolve.process_parallel - INFO - Iteration 3: Program e4dad68b-8598-4643-bbc7-75bec0164dad (parent: 4c3b6e9b-c295-4b16-9322-5cf08a68dc81) completed in 19.78s
+2026-02-13 14:22:57,338 - openevolve.process_parallel - INFO - Metrics: combined_score=-5000.0000
+2026-02-13 14:41:56,704 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 4, 'diversity': 5}
+2026-02-13 14:41:56,706 - openevolve.process_parallel - INFO - Iteration 4: Program 351681f2-3181-48e3-a633-cab32330cad7 (parent: 8566580c-311a-4aab-b109-7a21ee9d0039) completed in 1139.35s
+2026-02-13 14:41:56,706 - openevolve.process_parallel - INFO - Metrics: combined_score=-400.0000, makespan=920.0000, completed_jobs=5.0000, failed_jobs=2.0000, timed_out=0.0000
+2026-02-13 14:42:16,619 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 9, 'diversity': 8}
+2026-02-13 14:42:16,619 - openevolve.process_parallel - INFO - Iteration 5: Program 7f32e4a4-873a-4787-8525-ecd70cefb001 (parent: e4dad68b-8598-4643-bbc7-75bec0164dad) completed in 19.91s
+2026-02-13 14:42:16,620 - openevolve.process_parallel - INFO - Metrics: combined_score=-5000.0000
+2026-02-13 14:42:58,391 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 8, 'diversity': 4}
+2026-02-13 14:42:58,391 - openevolve.process_parallel - INFO - Iteration 6: Program 90fc8fbc-0dfa-44f6-8110-8b387e1b3de3 (parent: e4dad68b-8598-4643-bbc7-75bec0164dad) completed in 41.77s
+2026-02-13 14:42:58,391 - openevolve.process_parallel - INFO - Metrics: combined_score=-5000.0000
+2026-02-13 14:59:28,334 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 2, 'diversity': 7}
+2026-02-13 14:59:28,335 - openevolve.database - INFO - New best program d734477b-dc1f-4878-b993-63bf606c9f53 replaces 8566580c-311a-4aab-b109-7a21ee9d0039 (combined_score: -400.0000 → -200.0000, +200.0000)
+2026-02-13 14:59:28,335 - openevolve.process_parallel - INFO - Iteration 7: Program d734477b-dc1f-4878-b993-63bf606c9f53 (parent: 351681f2-3181-48e3-a633-cab32330cad7) completed in 989.94s
+2026-02-13 14:59:28,336 - openevolve.process_parallel - INFO - Metrics: combined_score=-200.0000, makespan=762.0000, completed_jobs=6.0000, failed_jobs=1.0000, timed_out=0.0000
+2026-02-13 14:59:28,336 - openevolve.process_parallel - INFO - 🌟 New best solution found at iteration 7: d734477b-dc1f-4878-b993-63bf606c9f53
+2026-02-13 15:16:00,583 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 5, 'diversity': 5}
+2026-02-13 15:16:00,587 - openevolve.database - INFO - Population size (9) exceeds limit (8), removing 1 programs
+2026-02-13 15:16:00,587 - openevolve.database - INFO - Population size after cleanup: 8
+2026-02-13 15:16:00,588 - openevolve.process_parallel - INFO - Iteration 8: Program cab688ba-5481-442f-9d11-9f602a79b5ce (parent: 351681f2-3181-48e3-a633-cab32330cad7) completed in 992.24s
+2026-02-13 15:16:00,588 - openevolve.process_parallel - INFO - Metrics: combined_score=-200.0000, makespan=740.0000, completed_jobs=6.0000, failed_jobs=1.0000, timed_out=0.0000
+2026-02-13 15:16:32,074 - openevolve.database - INFO - Population size (9) exceeds limit (8), removing 1 programs
+2026-02-13 15:16:32,074 - openevolve.database - INFO - Population size after cleanup: 8
+2026-02-13 15:16:32,074 - openevolve.process_parallel - INFO - Iteration 9: Program 287c2a6c-af88-4e14-91b3-ef83c6324985 (parent: 90fc8fbc-0dfa-44f6-8110-8b387e1b3de3) completed in 31.49s
+2026-02-13 15:16:32,074 - openevolve.process_parallel - INFO - Metrics: combined_score=-5000.0000
+2026-02-13 15:17:10,283 - openevolve.controller - INFO - Received signal 2, initiating graceful shutdown...
+2026-02-13 15:17:10,286 - openevolve.process_parallel - INFO - Graceful shutdown requested...
+2026-02-13 15:17:10,288 - openevolve.process_parallel - INFO - Shutdown requested, canceling remaining evaluations...
+2026-02-13 15:17:10,288 - openevolve.process_parallel - INFO - ✅ Evolution completed - Shutdown requested
+2026-02-13 15:17:10,293 - openevolve.controller - INFO - Evolution stopped due to shutdown request
+2026-02-13 15:17:16,852 - openevolve.process_parallel - INFO - Stopped process pool
+2026-02-13 15:17:16,852 - openevolve.controller - INFO - Using tracked best program: d734477b-dc1f-4878-b993-63bf606c9f53
+2026-02-13 15:17:16,852 - openevolve.controller - INFO - Evolution complete. Best program has metrics: combined_score=-200.0000, makespan=762.0000, completed_jobs=6.0000, failed_jobs=1.0000, timed_out=0.0000
+2026-02-13 15:17:16,854 - openevolve.controller - INFO - Saved best program to openevolve_output/best/best_program.py with program info to openevolve_output/best/best_program_info.json
