@@ -16,4 +16,4 @@ spec:
       restartPolicy: Never
       nodeSelector:
         # cca-project-nodetype: "parsec"
-        kubernetes.io/hostname: node-a-2core-81w9
+        kubernetes.io/hostname: node-a-8core-dp63

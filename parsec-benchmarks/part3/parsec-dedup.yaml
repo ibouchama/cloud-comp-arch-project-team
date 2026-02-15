@@ -15,5 +15,5 @@ spec:
         args: ["-c", "./run -a run -S parsec -p dedup -i native -n 2"]
       restartPolicy: Never
       nodeSelector:
-        kubernetes.io/hostname: node-b-2core-g1wk
+        kubernetes.io/hostname: node-a-8core-dp63
    

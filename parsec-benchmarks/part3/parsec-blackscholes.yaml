@@ -15,4 +15,4 @@ spec:
         args: ["-c", "./run -a run -S parsec -p blackscholes -i native -n 4"]
       restartPolicy: Never
       nodeSelector:
-        kubernetes.io/hostname: node-c-4core-hs9x
+        kubernetes.io/hostname: node-b-4core-wlgg

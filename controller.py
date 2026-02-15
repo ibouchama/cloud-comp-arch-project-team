@@ -23,12 +23,12 @@ class SchedulerController:
         logpath = os.getenv("JOBS_LOG", None)
         self.LOG = SchedulerLogger(logfile=logpath)
 
-        self.benchmarks = benchmarks or [Job.FREQMINE, Job.FERRET, Job.CANNEAL,
-                 Job.BLACKSCHOLES, Job.VIPS, Job.RADIX, Job.DEDUP]
+        self.benchmarks = benchmarks or [Job.FREQMINE, Job.BARNES, Job.CANNEAL,
+                 Job.BLACKSCHOLES, Job.VIPS, Job.RADIX, Job.STREAMCLUSTER]
 
         # reorder from longest→shortest:
-        order = [Job.FREQMINE, Job.FERRET, Job.CANNEAL,
-                 Job.BLACKSCHOLES, Job.VIPS, Job.RADIX, Job.DEDUP]
+        order = [Job.FREQMINE, Job.BARNES, Job.CANNEAL,
+                 Job.BLACKSCHOLES, Job.VIPS, Job.RADIX, Job.STREAMCLUSTER]
         self.queue = [j for j in order if j in self.benchmarks]
 
         # default core pools
@@ -74,11 +74,11 @@ class SchedulerController:
     def launch_all_batches(self):
         # launch every queued job on cores 2,3
         for job in self.benchmarks:
-            img = f"anakli/cca:{'splash2x' if job==Job.RADIX else 'parsec'}_{job.value}"
+            img = f"anakli/cca:{'splash2x' if job in (Job.RADIX,Job.BARNES) else 'parsec'}_{job.value}"
             threads = 2
             cpus = ','.join(str(c) for c in self.batch_cores)
             self.client.containers.run(
-                img, f"./run -a run -S {'splash2x' if job==Job.RADIX else 'parsec'} -p {job.value} -i native -n {threads}",
+                img, f"./run -a run -S {'splash2x' if job in (Job.RADIX,Job.BARNES) else 'parsec'} -p {job.value} -i native -n {threads}",
                 detach=True, name=job.value, cpuset_cpus=cpus,
                 labels={"scheduler":"true"}, remove=False
             )
@@ -134,8 +134,8 @@ class SchedulerController:
             # pop the next job off the queue
             job = self.queue.pop(0)
 
-            img = f"anakli/cca:{'splash2x' if job==Job.RADIX else 'parsec'}_{job.value}"
-            cmd = f"./run -a run -S {'splash2x' if job==Job.RADIX else 'parsec'} \
+            img = f"anakli/cca:{'splash2x' if job in (Job.RADIX,Job.BARNES) else 'parsec'}_{job.value}"
+            cmd = f"./run -a run -S {'splash2x' if job in (Job.RADIX,Job.BARNES) else 'parsec'} \
                    -p {job.value} -i native -n 2"
 
             # start it on cores 2,3

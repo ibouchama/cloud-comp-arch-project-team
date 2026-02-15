@@ -15,4 +15,4 @@ spec:
         args: ["-c", "./run -a run -S splash2x -p radix -i native -n 4"]
       restartPolicy: Never
       nodeSelector:
-        kubernetes.io/hostname: node-d-4core-cr77
+        kubernetes.io/hostname: node-a-8core-dp63

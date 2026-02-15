@@ -13,4 +13,4 @@ spec:
       args: ["-c", "taskset -c 0 ./memcached -t 1 -u memcache"]
   nodeSelector:
     # cca-project-nodetype: "memcached"
-    kubernetes.io/hostname: node-b-2core-g1wk
+    kubernetes.io/hostname: node-a-8core-dp63
