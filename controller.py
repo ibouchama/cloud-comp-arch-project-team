@@ -23,12 +23,12 @@ class SchedulerController:
         logpath = os.getenv("JOBS_LOG", None)
         self.LOG = SchedulerLogger(logfile=logpath)
 
-        self.benchmarks = benchmarks or [Job.FREQMINE, Job.BARNES, Job.CANNEAL,
-                 Job.BLACKSCHOLES, Job.VIPS, Job.RADIX, Job.STREAMCLUSTER]
+        self.benchmarks = benchmarks or [Job.STREAMCLUSTER, Job.FREQMINE, Job.BARNES, Job.CANNEAL,
+                 Job.BLACKSCHOLES, Job.VIPS, Job.RADIX]
 
         # reorder from longest→shortest:
-        order = [Job.FREQMINE, Job.BARNES, Job.CANNEAL,
-                 Job.BLACKSCHOLES, Job.VIPS, Job.RADIX, Job.STREAMCLUSTER]
+        order = [Job.STREAMCLUSTER, Job.FREQMINE, Job.BARNES, Job.CANNEAL,
+                 Job.BLACKSCHOLES, Job.VIPS, Job.RADIX]
         self.queue = [j for j in order if j in self.benchmarks]
 
         # default core pools

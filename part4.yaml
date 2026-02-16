@@ -13,7 +13,7 @@ spec:
   cloudConfig:
     gceServiceAccount: default
   cloudProvider: gce
-  configBase: gs://cca-eth-2025-group-94-sbouabid/part4.k8s.local
+  configBase: gs://cca-ta-2026/part4.k8s.local
   containerRuntime: containerd
   etcdClusters:
   - cpuRequest: 200m
@@ -40,7 +40,7 @@ spec:
   networking:
     kubenet: {}
   nonMasqueradeCIDR: 100.64.0.0/10
-  project: cca-eth-2025-group-94
+  project: cca-ta-2026
   sshAccess:
   - 0.0.0.0/0
   subnets:

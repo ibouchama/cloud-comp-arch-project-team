@@ -7,7 +7,7 @@ source env_setup.sh
 kops create -f part4.yaml
 
 # Add SSH key to the cluster
-kops create secret --name part4.k8s.local sshpublickey admin -i ~/.ssh/cloud-computing.pub
+kops create secret --name part4.k8s.local sshpublickey admin -i ~/.ssh/cloud-computing-ta.pub
 
 # Deploy the cluster
 kops update cluster --name part4.k8s.local --yes --admin
